@@ -1,0 +1,6 @@
+How to test with Robot Framework.
+
+I'm using Robot Framework to automate access, searches, and other tasks on the Real Python website. Simulating an end user experience.
+
+Real Python:
+https://realpython.com/
