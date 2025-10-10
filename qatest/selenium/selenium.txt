@@ -1,6 +1,0 @@
-How to test with Selenium.
-
-I'm using Selenium to automate a web form on the Selenium website. Simulating an end user experience.
-
-Selenium:
-https://www.selenium.dev/selenium/web/web-form.html
