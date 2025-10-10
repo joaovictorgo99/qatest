@@ -1,6 +1,6 @@
 import unittest
 
-from qatest.calculator.my_calculator.my_calculator import my_calculator
+from qatest.unittest.calculator.my_calculator import my_calculator
 
 class TestMyCalculator(unittest.TestCase):
     def test_add(self):

@@ -1,6 +1,6 @@
 import unittest
 
-from qatest.calculator.my_calculator.subtract import subtract
+from qatest.unittest.calculator.subtract import subtract
 
 class TestSubtract(unittest.TestCase):
     def test_int(self):

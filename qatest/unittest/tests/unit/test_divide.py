@@ -1,6 +1,6 @@
 import unittest
 
-from qatest.calculator.my_calculator.divide import divide
+from qatest.unittest.calculator.divide import divide
 
 class TestDivide(unittest.TestCase):
     def test_int(self):

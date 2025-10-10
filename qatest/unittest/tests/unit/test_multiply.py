@@ -1,6 +1,6 @@
 import unittest
 
-from qatest.calculator.my_calculator.multiply import multiply
+from qatest.unittest.calculator.multiply import multiply
 
 class TestMultiply(unittest.TestCase):
     def test_int(self):

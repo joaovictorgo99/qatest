@@ -1,7 +1,7 @@
 import json
 import unittest
 
-from qatest.calculator.my_calculator.my_calculator import my_calculator
+from qatest.unittest.calculator.my_calculator import my_calculator
 
 class Entries:
     def __init__(self, id, operation, x, y):
@@ -24,7 +24,7 @@ class App:
 
 class TestBasic(unittest.TestCase):
     def setUp(self):
-        self.app = App(database="qatest/calculator/tests/integration/fixtures/test_data.json")
+        self.app = App(database="./fixtures/test_data.json")
 
     def test_entry_count(self):
         self.assertEqual(len(self.app.entries), 100)
@@ -37,7 +37,7 @@ class TestBasic(unittest.TestCase):
 
 class TestComplex(unittest.TestCase):
     def setUp(self):
-        self.app = App(database="qatest/calculator/tests/integration/fixtures/test_data.json")
+        self.app = App(database="./fixtures/test_data.json")
 
     def test_add(self):
         entry = self.app.get_entry(67)
