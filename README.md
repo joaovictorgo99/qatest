@@ -6,11 +6,11 @@ Repository for studying, learning and practicing test development and software q
 
 This repository contains three branches.
 
-* Main: Where all changes are incorporated
-* Quality: Where software quality is evaluated
-* Tests: Where tests are developed
+* Main: Where all changes are incorporated;
+* Quality: Where software quality is evaluated;
+* Tests: Where tests are developed.
 
-Tests are developed using Appium, Cypress, Postman, Robot Framework, Selenium, and Unittest.
+Tests are developed using Appium, Cypress, Postman, Robot Framework, Selenium and Unittest.
 
 ## How to Use
 
